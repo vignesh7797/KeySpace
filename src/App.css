@@ -1,0 +1,85 @@
+.project {
+    background-size: 30rem;
+    background-position-y: 2rem;
+    background-position-x: -10rem;
+}
+
+.project .draw {
+    background-position: 0 4rem;
+    background-size: 100%;
+}
+
+.work .draw {
+    background-position: top;
+    background-size: 100%;
+}
+
+.extension .draw {
+    background-position: 8rem 1rem;
+    background-size: 90%;
+}
+
+.custom .draw {
+    background-position: 0 4rem;
+    background-size: 100%;
+}
+
+.pricing .draw{
+    background-position: 75% 0rem;
+    background-size: 50%;
+}
+
+.data .draw {
+    background-position: 4rem 1rem;
+    background-size: 100%;
+}
+
+@media only screen and (max-width: 1024px) {
+    .work .draw {
+        background-position: 2rem 1rem;
+        background-size: 100%;
+    }
+
+    .project .draw {
+        background-position: 1rem 3rem;
+        background-size: 100%;
+    }
+
+    .custom .draw {
+        background-position: 0 3rem;
+        background-size: 100%;
+    }
+
+    .pricing .draw{
+        background-position: 100% 0rem;
+        background-size: 60%;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .project {
+        background-size: 20rem;
+        background-position-y: 40%;
+        background-position-x: -5rem;
+    }
+
+    .project .draw {
+        background-position: 2rem 3rem;
+        background-size: 100%;
+    }
+
+    .work .draw {
+        background-position: 4rem 1rem;
+        background-size: 100%;
+    }
+
+    .custom .draw {
+        background-position: 5rem 3rem;
+        background-size: 100%;
+    }
+
+    .pricing .draw{
+        background-position: 6rem 0.5rem;
+        background-size: 100%;
+    }
+}

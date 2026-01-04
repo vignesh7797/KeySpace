@@ -1,0 +1,47 @@
+<svg width="710" height="661" viewBox="0 0 710 661" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="365.5" cy="330.5" r="329.5" stroke="#A7CEFC" stroke-width="2" stroke-dasharray="15 15"/>
+<circle cx="365.5" cy="330.5" r="192.5" stroke="#A7CEFC" stroke-width="2" stroke-dasharray="15 15"/>
+<circle cx="35" cy="331" r="35" fill="#FF5758"/>
+<circle cx="559" cy="331" r="35" fill="#37A3FF"/>
+<circle cx="366" cy="524" r="35" fill="#FFBF60"/>
+<circle cx="172" cy="331" r="35" fill="#37A3FF"/>
+<circle cx="172" cy="603" r="35" fill="#37A3FF"/>
+<circle cx="599" cy="106" r="35" fill="#37A3FF"/>
+<circle cx="675" cy="436" r="35" fill="#00CA75"/>
+<mask id="mask0_558_20509" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="640" y="401" width="70" height="70">
+<circle cx="675" cy="436" r="35" fill="#C4C4C4"/>
+</mask>
+<g mask="url(#mask0_558_20509)">
+</g>
+<circle cx="367" cy="137" r="35" fill="#00CA75"/>
+<mask id="mask1_558_20509" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="332" y="102" width="70" height="70">
+<circle cx="367" cy="137" r="35" fill="#C4C4C4"/>
+</mask>
+<g mask="url(#mask1_558_20509)">
+</g>
+<circle cx="175" cy="58" r="35" fill="#FFDC4D"/>
+<g filter="url(#filter0_d_558_20509)">
+<rect x="316" y="381" width="100" height="100" rx="10" transform="rotate(-90 316 381)" fill="white"/>
+</g>
+<g clip-path="url(#clip0_558_20509)">
+<path d="M347.589 359L357.835 359C360.955 359 362.619 355.139 360.435 352.78L350.189 341.519C347.953 339.053 344 340.661 344 344.04L344 355.3C344 357.338 345.612 359 347.589 359Z" fill="#5986EF"/>
+<path d="M344 305.7L344 316.961C344 320.285 347.953 321.947 350.189 319.481L360.435 308.22C362.567 305.861 360.955 302 357.835 302L347.589 302C345.612 302 344 303.662 344 305.7Z" fill="#5986EF"/>
+<path d="M369.017 327.953L387.012 308.22C389.144 305.861 387.532 302 384.411 302L374.062 302C373.073 302 372.137 302.429 371.461 303.18L348.837 327.953C347.537 329.401 347.537 331.599 348.837 333.047L371.461 357.82C372.137 358.571 373.073 359 374.062 359L384.411 359C387.532 359 389.196 355.139 387.012 352.78L369.017 333.047C367.716 331.599 367.716 329.401 369.017 327.953Z" fill="#5986EF"/>
+</g>
+<defs>
+<filter id="filter0_d_558_20509" x="277" y="246" width="178" height="178" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="11" operator="erode" in="SourceAlpha" result="effect1_dropShadow_558_20509"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="25"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_558_20509"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_558_20509" result="shape"/>
+</filter>
+<clipPath id="clip0_558_20509">
+<rect width="57" height="44" fill="white" transform="translate(344 359) rotate(-90)"/>
+</clipPath>
+</defs>
+</svg>

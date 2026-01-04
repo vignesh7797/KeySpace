@@ -1,0 +1,138 @@
+# Regular License
+
+## KeySpace Template - Regular License
+
+**License Version**: 1.0  
+**Effective Date**: January 3, 2026
+
+---
+
+## License Grant
+
+This license grants you, the purchaser, an ongoing, non-exclusive, worldwide license to use the digital work (the "Template").
+
+## What You CAN Do
+
+✅ **Use for End Products**
+- Create one single End Product for yourself or a client
+- Modify or manipulate the Template
+- Combine the Template with other works to create derivative works
+- Use the Template to create unlimited End Products for clients
+
+✅ **Commercial Use**
+- Use the Template in End Products that are sold or distributed for free
+- Use for commercial projects and client work
+
+✅ **Modifications**
+- Customize colors, fonts, images, and content
+- Add or remove features
+- Integrate with other libraries or frameworks
+
+## What You CANNOT Do
+
+❌ **Redistribution**
+- You cannot redistribute the Template source code (modified or not)
+- You cannot make the Template available "as-is" for others to download
+- You cannot sell or give away the Template source files
+
+❌ **Multiple End Products**
+- This license is for ONE End Product only
+- For multiple End Products, purchase multiple licenses
+
+❌ **Competing Products**
+- You cannot use the Template to create competing template/theme products
+- You cannot create a tool that allows others to build their own End Products using the Template
+
+## Definitions
+
+**End Product**: A customized implementation of the Template that meets the specific needs of you or your client.
+
+**Template**: The digital files, code, and assets purchased, including but not limited to:
+- React components
+- CSS/Tailwind styles
+- JavaScript files
+- Images and graphics
+- Documentation
+
+**Client**: An individual or entity receiving custom web development services from you.
+
+## Ownership
+
+- You own the End Product you create with the Template
+- We (the author) retain ownership of the Template itself
+- This is a license, not a transfer of ownership
+
+## Support & Updates
+
+- **Support Period**: 6 months from purchase date
+- **Updates**: Free updates for 6 months
+- **Extended Support**: Available for purchase separately
+
+## Liability
+
+THE TEMPLATE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE TEMPLATE.
+
+## Termination
+
+This license is effective until terminated. Your rights under this license will terminate automatically if you fail to comply with any of its terms.
+
+## Refund Policy
+
+Due to the nature of digital products, refunds are only available if:
+- The Template has critical bugs that cannot be fixed
+- Request is made within 7 days of purchase
+- No downloads or usage has occurred
+
+## Examples
+
+### ✅ Allowed Uses
+
+1. **Client Website**: You're hired to build a website for a restaurant. You use the Template to create their site.
+   - ✅ Allowed - This is one End Product for a client
+
+2. **Your Business**: You use the Template for your company's landing page.
+   - ✅ Allowed - This is one End Product for yourself
+
+3. **Customization**: You modify colors, add new sections, change content.
+   - ✅ Allowed - Modifications are encouraged
+
+4. **Integration**: You integrate the Template with your backend API.
+   - ✅ Allowed - You can combine with other works
+
+### ❌ NOT Allowed Uses
+
+1. **Reselling**: You buy the Template and sell it on another marketplace.
+   - ❌ Not Allowed - Cannot redistribute source code
+
+2. **Template Builder**: You create a SaaS tool where users can customize the Template.
+   - ❌ Not Allowed - Cannot create competing products
+
+3. **Multiple Projects**: You use one license for 10 different client projects.
+   - ❌ Not Allowed - Need separate licenses for each
+
+4. **Free Distribution**: You give the Template files to other developers.
+   - ❌ Not Allowed - Cannot share source code
+
+## Attribution
+
+Attribution is appreciated but not required. If you choose to credit:
+- "Built with KeySpace Template"
+- Link to purchase page (optional)
+
+## Contact
+
+For licensing questions or to purchase extended/custom licenses:
+- Email: vigneshwaran7797@gmail.com
+- Website: your-website.com
+
+---
+
+## Extended License
+
+For uses not covered by the Regular License (e.g., multiple End Products, SaaS applications, etc.), an Extended License is available. Contact us for details.
+
+---
+
+**By using this Template, you agree to be bound by the terms of this license.**
+
+Last Updated: January 3, 2026
